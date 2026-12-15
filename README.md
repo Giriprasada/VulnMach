@@ -4,6 +4,8 @@
 
 A self-contained Docker lab simulating a corporate web server with realistic vulnerabilities across three attack phases: **Initial Access → Privilege Escalation → Lateral Movement**.
 
+Lab default SSH for machine containers is on port **2222** (host SSH stays on 22).
+
 ---
 
 ## 🚀 Quick Start
